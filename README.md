@@ -36,7 +36,7 @@
 | :--- | :--- |
 | 🪻 **Fink!** <br> `2026.11 — present` | 은행 기업 통합 업무 시스템 플랫폼 <br> 금융 거래, AI 이상 거래 탐지(FDS), 소명 및 전자 결재 <br> `Spring Boot` `FastAPI` `PostgreSQL` `LightGBM` |
 | 🫧 **Q-FLOW** <br> `2026.09 — 2026.10` | 마스크팩 제조 공정 실시간 모니터링 <br> LOT 단위 공정 이력 및 센서 데이터 연계, 이상 처리와 품질 판정 <br> `Java` `Spring Boot` `MySQL` `React` |
-| ☁️ **SeeQ** | 시각장애인을 위한 AI 보조 서비스 |
+| ☁️ **SeeQ** <br> `2026.03 — 2026.10` | 시각장애인 AI 보행 보조 HW & APP <br> 경량·저가형 보행 보조기기로 전방 촬영 및 위험도 분류, 진동·안내음 알림, 길 찾기와 사용자-보호자 연동 지원 <br> **Role:** Fine-tuning · 위험도 분류 로직(Python) · 팀 리더 · HW <br> `YOLO` `Python` `Raspberry Pi` `React Native` |
 
 <br>
 
