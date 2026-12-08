@@ -4,7 +4,7 @@
 
 <br>
 
-### 1. 자기소개 ✴️
+### 안녕하세요!
 
 도메인의 흐름을 읽어 로직을 완성하는 백엔드 개발자, 황소연입니다.
 
@@ -19,7 +19,7 @@ const soyeon = {
 
 <br>
 
-### 2. 기술 스택
+### 기술 스택
 
 <table>
   <tr>
@@ -44,7 +44,7 @@ const soyeon = {
 
 <br>
 
-### 3. 주요 프로젝트
+### 주요 프로젝트
 
 | 프로젝트 | 주요 내용 |
 | :--- | :--- |
@@ -54,7 +54,7 @@ const soyeon = {
 
 <br>
 
-### 4. GitHub 활동
+### GitHub 활동
 
 <p align="center">
   <a href="https://github.com/hsyonii#js-contribution-activity">
