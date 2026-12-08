@@ -57,10 +57,12 @@ const soyeon = {
 ### 4. GitHub 활동
 
 <p align="center">
-  <a href="https://github.com/hsyonii">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=hsyonii&amp;bg_color=ede7f9&amp;color=68538d&amp;line=9277c4&amp;point=68538d&amp;area=true&amp;area_color=c9b8ec&amp;hide_border=true&amp;custom_title=my%20little%20coding%20garden" width="100%" alt="GitHub contribution activity graph" />
+  <a href="https://github.com/hsyonii#js-contribution-activity">
+    <img src="./assets/activity-link.svg" width="100%" alt="GitHub 공식 기여 활동 보기" />
   </a>
 </p>
+
+<p align="center"><sub>실시간 잔디 및 기여 내역은 GitHub 공식 프로필에서 확인할 수 있습니다.</sub></p>
 
 <br>
 
