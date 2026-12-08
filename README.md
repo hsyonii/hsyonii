@@ -4,35 +4,30 @@
 
 <br>
 
-### ✦ 01 / about me
+### 1. 자기소개 ✴️
 
-> 작은 문제도 깊이 고민하고, 더 나은 서비스를 만드는 백엔드 개발자를 꿈꿉니다.
-
-- ☁️ Interested in backend engineering, FinTech & AI
-- 🎧 Currently building **Fink!**
-- ☕ Learning by building, one commit at a time.
-
-<br>
-
-### ✦ 02 / my digital toolbox
-
-**Backend**
-
-<img src="https://img.shields.io/badge/Java-EDE7F9?style=flat-square&logo=openjdk&logoColor=68538D" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-EDE7F9?style=flat-square&logo=springboot&logoColor=68538D" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Python-EDE7F9?style=flat-square&logo=python&logoColor=68538D" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-EDE7F9?style=flat-square&logo=fastapi&logoColor=68538D" alt="FastAPI" /> <img src="https://img.shields.io/badge/JPA-EDE7F9?style=flat-square&logoColor=68538D" alt="JPA" /> <img src="https://img.shields.io/badge/JWT-EDE7F9?style=flat-square&logo=jsonwebtokens&logoColor=68538D" alt="JWT" />
-
-**Database**
-
-<img src="https://img.shields.io/badge/MySQL-EDE7F9?style=flat-square&logo=mysql&logoColor=68538D" alt="MySQL" /> <img src="https://img.shields.io/badge/PostgreSQL-EDE7F9?style=flat-square&logo=postgresql&logoColor=68538D" alt="PostgreSQL" />
-
-**Frontend & Tools**
-
-<img src="https://img.shields.io/badge/React-EDE7F9?style=flat-square&logo=react&logoColor=68538D" alt="React" /> <img src="https://img.shields.io/badge/Flutter-EDE7F9?style=flat-square&logo=flutter&logoColor=68538D" alt="Flutter" /> <img src="https://img.shields.io/badge/JavaScript-EDE7F9?style=flat-square&logo=javascript&logoColor=68538D" alt="JavaScript" /> <img src="https://img.shields.io/badge/Git-EDE7F9?style=flat-square&logo=git&logoColor=68538D" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-EDE7F9?style=flat-square&logo=github&logoColor=68538D" alt="GitHub" /> <img src="https://img.shields.io/badge/Jira-EDE7F9?style=flat-square&logo=jira&logoColor=68538D" alt="Jira" />
+```javascript
+const soyeon = {
+  role: 'Backend Developer',
+  interests: ['FinTech', 'AI', 'Backend'],
+  currently: 'Building Fink!',
+  mindset: 'Keep learning, keep building.'
+};
+```
 
 <br>
 
-### ✦ 03 / things i've built
+### 2. 기술 스택
 
-| Project | Description |
+<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="48" height="48" alt="Java" /> &nbsp; <img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" width="48" height="48" alt="Spring Boot" /> &nbsp; <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="48" height="48" alt="Python" /> &nbsp; <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="48" height="48" alt="FastAPI" /> &nbsp; <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="48" height="48" alt="MySQL" /> &nbsp; <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="48" height="48" alt="PostgreSQL" /> &nbsp; <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" /> &nbsp; <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" /> &nbsp; <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="48" height="48" alt="Flutter" /> &nbsp; <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" /> &nbsp; <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" /> &nbsp; <img src="https://skillicons.dev/icons?i=jira&amp;theme=dark" width="48" height="48" alt="Jira" />
+
+`JPA` · `JWT` · `LightGBM` · `YOLO` · `Raspberry Pi` · `React Native`
+
+<br>
+
+### 3. 주요 프로젝트
+
+| 프로젝트 | 주요 내용 |
 | :--- | :--- |
 | 🪻 **Fink!** <br> `2026.11 — present` | 은행 기업 통합 업무 시스템 플랫폼 <br> 금융 거래, AI 이상 거래 탐지(FDS), 소명 및 전자 결재 <br> `Spring Boot` `FastAPI` `PostgreSQL` `LightGBM` |
 | 🫧 **Q-FLOW** <br> `2026.09 — 2026.10` | 마스크팩 제조 공정 실시간 모니터링 <br> LOT 단위 공정 이력 및 센서 데이터 연계, 이상 처리와 품질 판정 <br> `Java` `Spring Boot` `MySQL` `React` |
@@ -40,7 +35,7 @@
 
 <br>
 
-### ✦ 04 / my little coding garden
+### 4. GitHub 활동
 
 <p align="center">
   <a href="https://github.com/hsyonii">
