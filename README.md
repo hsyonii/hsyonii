@@ -36,7 +36,7 @@ const soyeon = {
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="48" height="48" alt="Flutter" /><br/><sub>Flutter</sub></td>
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" /><br/><sub>JavaScript</sub></td>
     <td align="center" width="100"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" /><br/><sub>GitHub</sub></td>
-    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=jira&amp;theme=dark" width="48" height="48" alt="Jira" /><br/><sub>Jira</sub></td>
+    <td align="center" width="100"><img src="./assets/jira.svg" width="48" height="48" alt="Jira" /><br/><sub>Jira</sub></td>
   </tr>
 </table>
 
