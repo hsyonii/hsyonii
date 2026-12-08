@@ -21,7 +21,24 @@ const soyeon = {
 
 ### 2. 기술 스택
 
-<img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="48" height="48" alt="Java" /> &nbsp; <img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" width="48" height="48" alt="Spring Boot" /> &nbsp; <img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="48" height="48" alt="Python" /> &nbsp; <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="48" height="48" alt="FastAPI" /> &nbsp; <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="48" height="48" alt="MySQL" /> &nbsp; <img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="48" height="48" alt="PostgreSQL" /> &nbsp; <img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" /> &nbsp; <img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" /> &nbsp; <img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="48" height="48" alt="Flutter" /> &nbsp; <img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" /> &nbsp; <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" /> &nbsp; <img src="https://skillicons.dev/icons?i=jira&amp;theme=dark" width="48" height="48" alt="Jira" />
+<table>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=java&amp;theme=dark" width="48" height="48" alt="Java" /><br/><sub>Java</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=spring&amp;theme=dark" width="48" height="48" alt="Spring Boot" /><br/><sub>Spring Boot</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=python&amp;theme=dark" width="48" height="48" alt="Python" /><br/><sub>Python</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="48" height="48" alt="FastAPI" /><br/><sub>FastAPI</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="48" height="48" alt="MySQL" /><br/><sub>MySQL</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="48" height="48" alt="PostgreSQL" /><br/><sub>PostgreSQL</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=react&amp;theme=dark" width="48" height="48" alt="React" /><br/><sub>React</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=git&amp;theme=dark" width="48" height="48" alt="Git" /><br/><sub>Git</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=flutter&amp;theme=dark" width="48" height="48" alt="Flutter" /><br/><sub>Flutter</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=js&amp;theme=dark" width="48" height="48" alt="JavaScript" /><br/><sub>JavaScript</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=github&amp;theme=dark" width="48" height="48" alt="GitHub" /><br/><sub>GitHub</sub></td>
+    <td align="center" width="100"><img src="https://skillicons.dev/icons?i=jira&amp;theme=dark" width="48" height="48" alt="Jira" /><br/><sub>Jira</sub></td>
+  </tr>
+</table>
 
 `JPA` · `JWT` · `LightGBM` · `YOLO` · `Raspberry Pi` · `React Native`
 
