@@ -6,6 +6,8 @@
 
 ### 1. 자기소개 ✴️
 
+도메인의 흐름을 읽어 로직을 완성하는 백엔드 개발자, 황소연입니다.
+
 ```javascript
 const soyeon = {
   role: 'Backend Developer',
