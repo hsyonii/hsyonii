@@ -44,6 +44,17 @@ const soyeon = {
 
 <br>
 
+### 핵심 개발 역량
+
+| Core Competencies | Details |
+| :--- | :--- |
+| **Business Logic** | 도메인 분석 및 업무 흐름 기반 비즈니스 로직 설계 |
+| **Data Engineering** | 관계형 DB 설계 및 데이터 정합성을 고려한 처리 로직 구현 |
+| **AI Integration** | AI 모델과 서비스 로직을 연계한 데이터 처리 파이프라인 구현 |
+| **System Reliability** | 예외 처리, 트랜잭션 관리 및 데이터 유효성 검증 |
+
+<br>
+
 ### 주요 프로젝트
 
 | 프로젝트 | 주요 내용 |
