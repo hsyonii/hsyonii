@@ -40,7 +40,7 @@ const soyeon = {
   </tr>
 </table>
 
-`JPA` · `JWT` · `LightGBM` · `YOLO` · `Raspberry Pi` · `React Native`
+`REST API` · `JPA` · `JWT` · `LightGBM` · `YOLO` · `Raspberry Pi` · `React Native`
 
 <br>
 
